@@ -1,7 +1,7 @@
 ##  HYY 3568 Series Device
 Logo replacement steps:
 1. Convert the new logo image format to. bmp format, and prepare two logo images to be renamed as logo. bmp and logo kernel. bmp.
-2. Copy two new. bmp format logos to the device root directory (storage/mutated/0/) through the file manager, and delete the default logo.
+2. Copy two new. bmp format logos to the device root directory (storage/mutated/0/) through the file manager.
 3. Click Settings ->Display ->Replace startup logo
 
 logo替换步骤:
