@@ -9,7 +9,7 @@ logo替换步骤:
 2. 将bmp格式的logo复制到storage/emulated/0/下
 3. 点击 设置-->显示-->替换开机Logo
 
-### Demo Video
+Demo Video
 [https://www.youtube.com/watch?v=LBwPGcezCFQ](https://www.youtube.com/watch?v=LBwPGcezCFQ)
 
 
@@ -22,3 +22,8 @@ logo替换步骤:
 <p>Set to change logo</p>
 
 
+***
+
+
+
+##  HYY 3566 Series Device
