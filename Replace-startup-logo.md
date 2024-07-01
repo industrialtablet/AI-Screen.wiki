@@ -9,7 +9,7 @@ logo替换步骤:
 2. 将bmp格式的logo通过文件管理器复制到设备根目录下（storage/emulated/0/）
 3. 点击 设置-->显示-->替换开机Logo
 
-Demo Video
+Demo Video ->
 [https://www.youtube.com/watch?v=LBwPGcezCFQ](https://www.youtube.com/watch?v=LBwPGcezCFQ)
 
 
