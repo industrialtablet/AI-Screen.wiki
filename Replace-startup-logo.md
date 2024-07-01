@@ -6,7 +6,7 @@ Logo replacement steps:
 
 logo替换步骤:
 1. logo需要两张bmp格式图片，分别为 logo.bmp 和 logo_kernel.bmp (其余格式图片均要转为bmp格式)
-2. 将bmp格式的logo复制到storage/emulated/0/下
+2. 将bmp格式的logo通过文件管理器复制到设备根目录下（storage/emulated/0/）
 3. 点击 设置-->显示-->替换开机Logo
 
 Demo Video
