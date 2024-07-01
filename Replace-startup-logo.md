@@ -13,13 +13,13 @@ Demo Video
 [https://www.youtube.com/watch?v=LBwPGcezCFQ](https://www.youtube.com/watch?v=LBwPGcezCFQ)
 
 
+<p>Logo storage directory ↓</p>
+   <img src="https://github.com/industrialtablet/AI-Screen/blob/main/Documents/wiki/img-replace-logo/3568-1.jpg" width="auto" height="auto"/>
 
-   <img src="https://github.com/industrialtablet/AI-Screen/blob/main/Documents/wiki/img-replace-logo/3568-1.jpg" width="450" height="auto"/><br/>
-<p>Logo storage directory</p>
 
+<p>Set to change logo ↓</p>
+   <img src="https://github.com/industrialtablet/AI-Screen/blob/main/Documents/wiki/img-replace-logo/3568-2.jpg" width="auto" height="auto"/>
 
-   <img src="https://github.com/industrialtablet/AI-Screen/blob/main/Documents/wiki/img-replace-logo/3568-2.jpg" width="450" height="auto"/><br/>
-<p>Set to change logo</p>
 
 
 ***
