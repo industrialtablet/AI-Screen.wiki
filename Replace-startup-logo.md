@@ -27,3 +27,12 @@ Demo Video
 
 
 ##  HYY 3566 Series Device
+Logo replacement steps: (For the method of making the logo file of lbootanimation.zip, please contact us)
+1. Put the boot animation file [bootanimation.zip] and the replacement logo switch file [yf_replace_logo.xml] in the root directory of the USB flash drive
+2. After booting up, enter the desktop and insert the USB flash drive to automatically update the logo
+3. When you see the boot animation update completed on the screen, it will take effect the next time you boot up
+
+logo替换步骤：（lbootanimation.zip的logo文件制作方式可联系我们）
+1. U盘根目录放入开机动画文件【bootanimation.zip】和替换logo开关文件【yf_replace_logo.xml】
+2. 开机后，进入桌面插入U盘会自动更新logo
+3. 看到屏幕上开机动画更新完成即可。下次开机生效
