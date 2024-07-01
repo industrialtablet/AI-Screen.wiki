@@ -9,3 +9,16 @@ logo替换步骤:
 2. 将bmp格式的logo复制到storage/emulated/0/下
 3. 点击 设置-->显示-->替换开机Logo
 
+### Demo Video
+[https://www.youtube.com/watch?v=LBwPGcezCFQ](https://www.youtube.com/watch?v=LBwPGcezCFQ)
+
+
+
+   <img src="https://github.com/industrialtablet/AI-Screen/blob/main/Documents/wiki/img-replace-logo/3568-1.jpg" width="450" height="auto"/><br/>
+<p>Logo storage directory</p>
+
+
+   <img src="https://github.com/industrialtablet/AI-Screen/blob/main/Documents/wiki/img-replace-logo/3568-2.jpg" width="450" height="auto"/><br/>
+<p>Set to change logo</p>
+
+
